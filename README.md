@@ -1,5 +1,4 @@
-# Ex.05 Design a Website for Server Side Processing
-## Date:
+# Ex.03 Design a Website for Server Side Processing
 
 ## AIM:
  To design a website to calculate the surface area of a right cylinder on the server side. 
@@ -36,10 +35,10 @@ Publish the website in the given URL.
 
 
 ## SERVER SIDE PROCESSING:
-
+![alt text](<Screenshot 2026-12-18 184218.png>)
 
 ## HOMEPAGE:
-
+![alt text](<Screenshot 2026-12-18 183439.png>)
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
